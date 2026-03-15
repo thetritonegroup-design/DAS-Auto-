@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-das-black: #050505;
+  --color-das-red: #E60000;
+  --color-das-red-hover: #CC0000;
+  --color-das-silver: #E5E7EB;
+  --color-das-silver-dark: #9CA3AF;
+  --color-das-border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  background-color: var(--color-das-black);
+  color: var(--color-das-silver);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom dashed border utility for the Baseten-style grid */
+.das-grid-border {
+  background-image: linear-gradient(to right, var(--color-das-border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-das-border) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Subtle animated gradient background */
+.bg-gradient-radial-subtle {
+  background: radial-gradient(circle at 50% 0%, rgba(230, 0, 0, 0.05) 0%, transparent 50%);
+}
+
+/* Hide scrollbar for clean horizontal scrolls if needed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
